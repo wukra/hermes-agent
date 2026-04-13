@@ -9314,11 +9314,11 @@ class HermesCLI:
             'input-rule': '#CD7F32',
             # Clipboard image attachment badges
             'image-badge': '#87CEEB bold',
-            'completion-menu': 'bg:#1a1a2e #FFF8DC',
-            'completion-menu.completion': 'bg:#1a1a2e #FFF8DC',
-            'completion-menu.completion.current': 'bg:#333355 #FFD700',
-            'completion-menu.meta.completion': 'bg:#1a1a2e #888888',
-            'completion-menu.meta.completion.current': 'bg:#333355 #FFBF00',
+            'completion-menu': 'bg:#ffffff #1a1a2e',
+            'completion-menu.completion': 'bg:#ffffff #1a1a2e',
+            'completion-menu.completion.current': 'bg:#d0d7e6 #1a1a2e bold',
+            'completion-menu.meta.completion': 'bg:#ffffff #666666',
+            'completion-menu.meta.completion.current': 'bg:#d0d7e6 #333333',
             # Clarify question panel
             'clarify-border': '#CD7F32',
             'clarify-title': '#FFD700 bold',
